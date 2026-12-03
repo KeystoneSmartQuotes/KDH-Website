@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get Gladhand CDL</title><meta name="description" content="Keystone Digital Holdings LLC builds software, including Gladhand CDL, a study app for commercial driver's license tests."><link rel="stylesheet" href="../styles.css"><link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"></head><body>
+<header><nav><a class="brand" href="../index.html"><img src="../mark.png" alt="">Keystone Digital Holdings</a><a href="../contributions.html">Contributions</a><a href="../gladhand.html">Gladhand CDL</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav></header><main>
+<div style="text-align:center;max-width:560px;margin:0 auto">
+<img src="../gladhand-logo.png" alt="Gladhand CDL" style="height:110px;border-radius:14px">
+<h1 style="margin-top:20px">Get Gladhand CDL</h1>
+<p class="lead" style="margin:0 auto 24px">The CDL study app built around your state.</p>
+<p id="status" class="small"></p>
+<p><a id="ios" class="btn" style="margin:6px;min-width:220px">Download on the App Store</a></p>
+<p><a id="android" class="btn" style="margin:6px;min-width:220px">Get it on Google Play</a></p>
+<p class="small">Coming soon? Check back shortly, or email <a href="mailto:boone.carlson@keystonedigitalholdingsgroup.com">boone.carlson@keystonedigitalholdingsgroup.com</a> to hear when it launches.</p>
+</div>
+<script>
+// Fill these in when the store listings are live. Phones are sent straight to their store.
+var IOS_URL = "";      // e.g. https://apps.apple.com/us/app/gladhand-cdl/id0000000000
+var ANDROID_URL = "";  // e.g. https://play.google.com/store/apps/details?id=com.keystonedigital.gladhand
+var ua = navigator.userAgent || "";
+var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+var isAndroid = /Android/i.test(ua);
+if (isIOS && IOS_URL) location.replace(IOS_URL);
+else if (isAndroid && ANDROID_URL) location.replace(ANDROID_URL);
+function setBtn(id, url){ var a=document.getElementById(id); if(url){a.href=url;} else {a.style.opacity=.5; a.removeAttribute("href"); a.textContent += " (coming soon)";} }
+setBtn("ios", IOS_URL); setBtn("android", ANDROID_URL);
+</script>
+</main><footer><div>© 2026 Keystone Digital Holdings LLC · 25445 300th Ave, Wendell, MN 56590 · 320-284-2415 · <a href="mailto:boone.carlson@keystonedigitalholdingsgroup.com">boone.carlson@keystonedigitalholdingsgroup.com</a><br><a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Use</a></div></footer></body></html>
