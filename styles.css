@@ -9,3 +9,4 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}footer
 .small{font-size:14px;color:var(--muted)}ul{padding-left:22px}
 
 .hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap}.hero img{width:220px;height:auto}.hero div{flex:1;min-width:260px}h1,h2{color:var(--brand-dark)}.btn:hover{background:var(--brand-dark)}
+table th{text-align:left}table td:first-child{white-space:nowrap;width:130px;color:var(--muted)}
