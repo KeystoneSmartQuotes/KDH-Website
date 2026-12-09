@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Keystone Digital Holdings monogram">
+<rect width="128" height="128" rx="24" fill="#0e1420"/>
+<g color="#96b7c9" transform="translate(14 14) scale(.78125)"><g fill="none" stroke="currentColor" stroke-linecap="square" stroke-width="5.8">
+        <path d="M17 26v76m94-76v76M34 14v100m4-72 35-22M39 60l36 43M53 60h42m-42 0 23-22M53 60l23 23M95 35v54M46 91v23"/>
+        <circle cx="17" cy="17" r="7"/><circle cx="17" cy="111" r="7"/><circle cx="111" cy="17" r="7"/><circle cx="111" cy="111" r="7"/><circle cx="81" cy="17" r="7"/><circle cx="82" cy="111" r="7"/><circle cx="46" cy="82" r="7"/>
+      </g></g>
+</svg>
